@@ -1,0 +1,221 @@
+/* Wikipedia-inspired styling for FocusForge article */
+
+/* Custom font - Crimson Text (Wikipedia-style serif) */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* Reset and base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Crimson Text', 'Georgia', 'Times', serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #202122;
+  background: #fff;
+}
+
+/* HTML Tag Selectors - p and h2 */
+p {
+  margin: 0.5em 0 1em;
+  text-align: justify;
+  hyphens: auto; /* New CSS property - automatic hyphenation */
+}
+
+h2 {
+  font-family: 'Crimson Text', 'Georgia', serif;
+  font-size: 1.5em;
+  font-weight: 400;
+  border-bottom: 1px solid #a2a9b1;
+  margin: 1em 0 0.25em;
+  padding-bottom: 0;
+}
+
+/* Nav links - color, no underline, hover effect */
+nav a {
+  color: #0645ad;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a:visited {
+  color: #0b0080;
+}
+
+/* Grid 1 - Main layout grid */
+.main-layout {
+  display: grid;
+  grid-template-columns: 160px 1fr 200px;
+  grid-template-rows: auto;
+  gap: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+@media (max-width: 768px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Grid 2 - Image gallery grid */
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 1.5em 0;
+}
+
+/* Custom Classes */
+.infobox {
+  border: 1px solid #a2a9b1;
+  background: #f8f9fa;
+  font-size: 90%;
+  margin: 0 0 1em 1em;
+  float: right;
+  width: 280px;
+}
+
+.sidebar-toc {
+  font-size: 90%;
+  padding-right: 1em;
+}
+
+.mw-editsection-like {
+  background: #f8f9fa;
+  padding: 0.5em 1em;
+  border-radius: 2px;
+  margin: 1em 0;
+}
+
+/* Header */
+.header-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  align-items: center;
+  gap: 1em;
+  padding: 10px 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wiki-logo {
+  font-family: 'Crimson Text', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.25em;
+}
+
+.wiki-logo small {
+  font-weight: 400;
+  color: #54595d;
+}
+
+/* Dividers */
+hr {
+  border: none;
+  border-top: 1px solid #a2a9b1;
+  margin: 0.5em 0;
+}
+
+/* Article tabs nav - Grid 2 */
+.article-tabs {
+  display: grid;
+  grid-template-columns: auto auto 50px auto auto auto;
+  align-items: center;
+  gap: 0 1em;
+  padding: 0.25em 0;
+}
+
+.article-tabs span {
+  color: #202122;
+}
+
+.article-tabs a {
+  color: #0645ad;
+  text-decoration: none;
+}
+
+.article-tabs a:hover {
+  text-decoration: underline;
+}
+
+/* Infobox styling refinement */
+.infobox th {
+  text-align: left;
+  background: #eaecf0;
+  padding: 0.4em 0.6em;
+  font-weight: 400;
+}
+
+.infobox td {
+  padding: 0.4em 0.6em;
+}
+
+.infobox-header {
+  background: #cee0f2;
+  text-align: center;
+  font-size: 1.1em;
+  font-family: 'Crimson Text', Georgia, serif;
+}
+
+/* Link styling (global - Wikipedia blue) */
+a {
+  color: #0645ad;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #0b0080;
+}
+
+/* Image gallery items */
+.gallery-item {
+  border: 1px solid #c8ccd1;
+  background: #f8f9fa;
+  text-align: center;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.gallery-caption {
+  font-size: 88%;
+  padding: 0.4em;
+  color: #54595d;
+}
+
+/* Categories footer */
+.categories-footer {
+  background: #f8f9fa;
+  padding: 0.5em 1em;
+  font-size: 90%;
+}
+
+/* Scroll margin for anchor links (smooth scroll targets) */
+h2[id] {
+  scroll-margin-top: 2em;
+}
+
+/* Strong and em tag styling */
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
