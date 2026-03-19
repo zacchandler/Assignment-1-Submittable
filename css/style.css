@@ -1,9 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
 /* is your multi line comment */
-/* variable examples */
+/* variable examples — Wikipedia-like neutrals (structure matches course repo) */
 :root{
-    --content-background-color: rgba(255,255,255,0.85);
+    --content-background-color: #ffffff;
     --pagewidth: 960px;
+    --wiki-border: #a2a9b1;
+    --wiki-text: #202122;
+    --wiki-link: #0645ad;
+    --wiki-link-visited: #0b0080;
+    --wiki-gray-bg: #f8f9fa;
 }
 
 /* Reset some default browser styles */
@@ -15,21 +20,16 @@
 
 
 body{
-    background-color: cornflowerblue;
+    background-color: var(--wiki-gray-bg);
+    color: var(--wiki-text);
 }
 header{
-    /* background-color: rgba(255,255,255,0.75); */
     background-color: var(--content-background-color);
-    /* width: 960px; */
     width: var(--pagewidth);
-    /* width: 80%; */
-    padding: 20px; 
-    /* Add 20px of padding top right bottom left edges */
-    border-width: 5px;
-    border-style: solid;
-    border-color: blue;
-    margin-top: -7px;
-    margin-bottom: 0px;
+    padding: 20px;
+    border: 1px solid var(--wiki-border);
+    margin-top: 0;
+    margin-bottom: 0;
     margin-left: auto;
     margin-right: auto;
 
@@ -37,8 +37,9 @@ header{
 
 header > p{
     text-align: center;
-    font-family: sans-serif;
-    /* display: inline-block; */
+    font-family: 'Crimson Text', Georgia, 'Times New Roman', serif;
+    color: #54595d;
+    font-size: 0.95rem;
 }
 
 header > nav{
@@ -46,36 +47,41 @@ header > nav{
 }
 
 header > nav > ul{
-    width: 600px;
-    height: 200px;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    min-height: unset;
     margin: 0 auto;
     display: grid;
     grid-template-rows: auto;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-gap: 20px;
+    grid-gap: 12px 20px;
     justify-content: center;
     justify-items: center;
-    align-content: end;
+    align-content: center;
     align-items: center;
+    padding: 0.5rem 0;
 }
 
 header > nav > ul > li{
-    padding: 30px;
+    padding: 0;
     list-style: none;
-    background-color: aquamarine;
-
-
+    background-color: transparent;
 }
 
 header > nav > ul > li > a{
-    color: black;
-    font-size: 20px;
-    font-family: serif;
+    color: var(--wiki-link);
+    font-size: 0.95rem;
+    font-family: system-ui, 'Segoe UI', sans-serif;
     text-decoration: none;
 }
 
 header > nav > ul > li:hover{
-    background-color: green;
+    background-color: transparent;
+}
+
+header > nav > ul > li > a:hover{
+    text-decoration: underline;
 }
 
 main{
@@ -85,39 +91,39 @@ main{
     padding-right: 40px;
     padding-bottom: 20px;
     padding-left: 40px;
-    border-top-width: 20px;
-    border-top-style: dotted;
-    border-top-color: white;
+    border: 1px solid var(--wiki-border);
+    border-top: none;
     margin: 0px auto;
     /* margin: top/bottom left/right */
 }
 
 footer{
-    background-color: var(--content-background-color);
-    width: var(--pagewidth) ;
-    height: 50px;
-    border: 10px solid green;
-    padding: 20px;
+    background-color: var(--wiki-gray-bg);
+    width: var(--pagewidth);
+    min-height: 2rem;
+    border: 1px solid var(--wiki-border);
+    border-top: none;
+    padding: 12px 20px;
     margin: 0 auto;
-    margin-top: 50px;
+    margin-top: 0;
 }
 
 h1{
-    /* background-color: #333333; */
-    color: #777777;
+    color: var(--wiki-text);
     text-align: center;
-    text-decoration: underline;
-    font-family: 'Roboto', sans-serif;
-    font-weight: 100;
-    font-style: italic;
+    text-decoration: none;
+    font-family: 'Crimson Text', Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.75rem;
 }
 /* adding a , adds the property to the tag */
 h2, h3{
-    font-family: cursive; /* serif, sans-serif, monospace, fantasy,  */
+    font-family: 'Crimson Text', Georgia, 'Times New Roman', serif;
 }
 
 h2{
-    color: green;
+    color: var(--wiki-text);
 }
 
 .grid1{
@@ -143,18 +149,19 @@ h2{
     justify-content: end;
     align-content: start;
     align-items: end;
-    background-color: blueviolet;
-
+    background-color: var(--wiki-gray-bg);
+    border: 1px solid var(--wiki-border);
 }
 
 .grid3 p{
-    background-color: azure;
-
+    background-color: var(--content-background-color);
+    border: 1px solid #eaecf0;
+    padding: 0.5rem;
 }
 
 #section2{
-    color:firebrick;
-    background-color:chocolate;
+    color: var(--wiki-text);
+    background-color: transparent;
 }
 
 .grid4{
@@ -167,6 +174,13 @@ h2{
 .grid4 img{
     width: 100%;
     /* height: 400px; */
+}
+
+.wiki-gallery-placeholder {
+    grid-column: 1 / -1;
+    border: 1px solid #c8ccd1;
+    background: var(--wiki-gray-bg);
+    padding: 0.75rem 1rem;
 }
 
 /* --- FocusForge / Wikipedia article (preserves prior page content & layout) --- */
