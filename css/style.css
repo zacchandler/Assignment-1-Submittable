@@ -380,3 +380,65 @@ h2[id] {
     font-weight: 400;
     color: #54595d;
 }
+
+/* ---- Dark mode class (toggled by JavaScript) ---- */
+
+.dark-mode .wiki-body-text a {
+    color: #6db3f2;
+}
+
+.dark-mode .wiki-body-text a:visited {
+    color: #b4a7d6;
+}
+
+.dark-mode .sidebar-toc {
+    background-color: #1b1b2f;
+}
+
+.dark-mode .sidebar-appearance {
+    background-color: #1b1b2f;
+}
+
+.dark-mode .infobox {
+    background: #1e2a4a;
+    border-color: #1f4068;
+}
+
+.dark-mode .infobox th {
+    background: #162447;
+}
+
+.dark-mode .wiki-page-hr {
+    border-top-color: #1f4068;
+}
+
+.dark-mode h1,
+.dark-mode h2 {
+    color: #d4d4d4;
+}
+
+.dark-mode .wiki-body-text h2 {
+    color: #d4d4d4;
+    border-bottom-color: #1f4068;
+}
+
+.dark-mode .mw-editsection-like {
+    background: #1e2a4a;
+}
+
+.dark-mode .wiki-gallery-placeholder {
+    background: #1e2a4a;
+    border-color: #1f4068;
+}
+
+.dark-mode .article-tabs a {
+    color: #6db3f2;
+}
+
+.dark-mode header > p {
+    color: #9a9a9a;
+}
+
+.dark-mode .wiki-logo small {
+    color: #9a9a9a;
+}
