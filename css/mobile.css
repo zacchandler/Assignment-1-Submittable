@@ -1,7 +1,6 @@
 @import "style.css";
 
 header{
-    /* width: 430px; */
     width: 100%;
 }
 
@@ -9,6 +8,7 @@ header > nav{
     margin-top: 20px;
 }
 
+/* Vertical navigation for mobile */
 header > nav > ul{
     width: 100%;
     height: auto;
@@ -16,34 +16,98 @@ header > nav > ul{
     grid-template-columns: 1fr;
 }
 
+header > nav > ul > li{
+    text-align: center;
+    padding: 6px 0;
+    border-bottom: 1px solid #eaecf0;
+}
+
+header > nav > ul > li:last-child{
+    border-bottom: none;
+}
+
 main{
     width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
 }
 
 footer{
     width: 100%;
 }
 
-.grid1{
-    display: block;
+h1{
+    font-size: 1.3rem;
 }
 
-.wiki-top-bar {
-    grid-template-columns: 1fr;
-    text-align: center;
-}
-
+/* Stack the three-column layout into a single column */
 .wiki-columns {
     grid-template-columns: 1fr;
 }
 
+.sidebar-toc {
+    padding-right: 0;
+    padding-bottom: 0.75em;
+    border-bottom: 1px solid #a2a9b1;
+    margin-bottom: 0.75em;
+}
+
+.sidebar-appearance {
+    margin-top: 1em;
+    padding-left: 0;
+    border-top: 1px solid #a2a9b1;
+    padding-top: 0.75em;
+}
+
+/* Top bar stacks vertically */
+.wiki-top-bar {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 0.5em;
+}
+
+.wiki-search input[type="text"] {
+    width: 100%;
+    max-width: 280px;
+}
+
+/* Title row stacks */
+.wiki-title-row {
+    grid-template-columns: 1fr;
+    gap: 0.25em;
+}
+
+.wiki-title-row .title-serif {
+    font-size: 1.5rem;
+}
+
+/* Article tabs wrap nicely */
+.article-tabs {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35em;
+}
+
+/* Infobox goes full-width */
 .infobox {
     float: none;
     width: 100%;
     margin: 1em 0;
 }
 
-.article-tabs {
-    grid-template-columns: 1fr 1fr;
-    gap: 0.35em;
+/* All content grids go single-column */
+.grid1{
+    display: block;
+}
+
+.grid2{
+    grid-template-columns: 1fr;
+}
+
+.grid3{
+    grid-template-columns: 1fr;
+    height: auto;
+}
+
+.grid4{
+    grid-template-columns: 1fr;
 }

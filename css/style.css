@@ -370,6 +370,85 @@ h2[id] {
     scroll-margin-top: 2em;
 }
 
+/* ===== Responsiveness ===== */
+
+/* Tablet — up to 960px */
+@media only screen and (max-width: 960px) {
+    header,
+    main,
+    footer {
+        width: 100%;
+    }
+
+    main {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .wiki-columns {
+        grid-template-columns: 160px 1fr;
+    }
+
+    .sidebar-appearance {
+        display: none;
+    }
+
+    .infobox {
+        float: none;
+        width: 100%;
+        margin: 1em 0;
+    }
+
+    .grid3 {
+        grid-template-columns: 1fr 1fr 1fr;
+        height: auto;
+    }
+}
+
+/* Small tablet — up to 768px */
+@media only screen and (max-width: 768px) {
+    .wiki-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar-toc {
+        padding-right: 0;
+        padding-bottom: 1em;
+        border-bottom: 1px solid var(--wiki-border);
+        margin-bottom: 1em;
+    }
+
+    .wiki-top-bar {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 0.5em;
+    }
+
+    .wiki-title-row {
+        grid-template-columns: 1fr;
+        gap: 0.25em;
+    }
+
+    .article-tabs {
+        grid-template-columns: auto auto auto;
+        gap: 0.5em;
+    }
+
+    .grid1,
+    .grid2 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grid3 {
+        grid-template-columns: 1fr 1fr;
+        height: auto;
+    }
+
+    .grid4 {
+        grid-template-columns: 1fr;
+    }
+}
+
 .wiki-logo {
     font-family: 'Crimson Text', Georgia, serif;
     font-weight: 700;
